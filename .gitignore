@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 자체서명 인증서 / 제어 파일 (로컬 테스트용 — 공개 금지)
+*.pem
+*.key
+ctrl.json
+control.json
+
+# OS / 에디터
+.DS_Store
+.vscode/
+.idea/
